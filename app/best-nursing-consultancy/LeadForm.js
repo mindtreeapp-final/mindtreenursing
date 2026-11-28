@@ -26,7 +26,12 @@ function setZohoGlobals() {
   } catch (e) {}
 }
 
-export default function LeadForm() {
+// The props let other landing pages reuse this form; defaults suit this page.
+export default function LeadForm({
+  heading = "Let us lead you to your milestone",
+  buttonLabel = "Speak with an Advisor",
+  defaultCourse = "",
+}) {
   const [sent, setSent] = useState(false);
   const submitting = useRef(false);
 
@@ -71,7 +76,7 @@ export default function LeadForm() {
     <div className="bnc-form-card" id="enquire">
       <Script src="/zoho-validation.js" strategy="afterInteractive" onLoad={setZohoGlobals} />
 
-      <h2 className="bnc-form-heading">Let us lead you to your milestone</h2>
+      <h2 className="bnc-form-heading">{heading}</h2>
 
       <form
         name="form"
@@ -132,7 +137,7 @@ export default function LeadForm() {
             checktype="c1"
             aria-label="Select your Course"
             required
-            defaultValue=""
+            defaultValue={defaultCourse}
           >
             <option value="" disabled>Select your Course</option>
             {COURSES.map((c) => (
@@ -142,7 +147,7 @@ export default function LeadForm() {
           <p id="Dropdown1_error" className="bnc-ferr" style={{ display: "none" }}>Invalid value</p>
         </div>
 
-        <button type="submit" className="bnc-submit">Speak with an Advisor</button>
+        <button type="submit" className="bnc-submit">{buttonLabel}</button>
       </form>
 
       <div className="bnc-form-trust">

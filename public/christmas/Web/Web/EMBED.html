@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santa Offer: web embed examples</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 960px; margin: 40px auto; padding: 0 16px; color: #222; }
+  .hero-video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 16px; display: block; background: #1a0204; }
+  h2 { margin-top: 48px; }
+  code { background: #f3f3f3; padding: 2px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<h2>1. Recommended: autoplaying, looping, silent video (looks like a GIF, about 2 MB)</h2>
+<!-- Browsers only autoplay muted video, so keep "muted" and "playsinline". WebM first (smaller), MP4 as the fallback. -->
+<video class="hero-video" autoplay muted loop playsinline preload="metadata"
+       poster="santa_offer_poster.webp">
+  <source src="santa_offer_1080p_muted.webm" type="video/webm">
+  <source src="santa_offer_1080p_muted.mp4" type="video/mp4">
+  <img src="santa_offer_960.webp" alt="3 Days Free OSCE Training, a Christmas offer">
+</video>
+
+<h2>2. Video with sound and player controls</h2>
+<video class="hero-video" controls playsinline preload="metadata" poster="santa_offer_poster.jpg">
+  <source src="santa_offer_1080p_audio.webm" type="video/webm">
+  <source src="santa_offer_1080p_audio.mp4" type="video/mp4">
+</video>
+
+<h2>3. Animated image: use it where a &lt;video&gt; tag is not allowed (some CMS fields, email)</h2>
+<picture>
+  <source srcset="santa_offer_960.webp" type="image/webp">
+  <img src="santa_offer_480.gif" width="960" height="540" style="width:100%;height:auto;border-radius:16px"
+       alt="3 Days Free OSCE Training, a Christmas offer" loading="lazy">
+</picture>
+
+</body>
+</html>

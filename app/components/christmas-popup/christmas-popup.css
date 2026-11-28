@@ -1,0 +1,117 @@
+/* Christmas offer pop-up */
+.xmp {
+  margin: auto;
+  padding: 0;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+.xmp::backdrop {
+  background: rgba(20, 4, 8, 0.72);
+  backdrop-filter: blur(3px);
+}
+
+.xmp[open] { animation: xmpIn 0.35s ease both; }
+
+/* keeps the picture's shape, and always fits inside the screen */
+.xmp__card {
+  position: relative;
+  width: min(420px, calc(100vw - 32px), calc((100vh - 32px) * 736 / 1104));
+  width: min(420px, calc(100vw - 32px), calc((100dvh - 32px) * 736 / 1104));
+  aspect-ratio: 736 / 1104;
+  container-type: inline-size;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #6e0a18;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+}
+
+.xmp__image { object-fit: cover; }
+
+.xmp__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.xmp__close:hover { background: rgba(0, 0, 0, 0.65); }
+
+.xmp__close:focus-visible,
+.xmp__button:focus-visible {
+  outline: 2px solid #f1cb7a;
+  outline-offset: 2px;
+}
+
+/* text sits on the plain red area at the bottom of the picture */
+.xmp__text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.4cqi;
+  padding: 16cqi 6cqi 5cqi;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(180deg, rgba(76, 6, 16, 0) 0%, rgba(76, 6, 16, 0.88) 38%, #4c0610 100%);
+}
+
+.xmp__eyebrow {
+  color: #f1cb7a;
+  font-family: var(--xmp-body), sans-serif;
+  font-size: 2.8cqi;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.xmp__title {
+  margin: 0;
+  font-family: var(--xmp-head), Georgia, serif;
+  font-size: 6.1cqi;
+  font-weight: 700;
+  line-height: 1.18;
+  text-wrap: balance;
+}
+
+.xmp__title span { display: block; }
+
+.xmp__button {
+  margin-top: 1.4cqi;
+  padding: 3.2cqi 10cqi;
+  border-radius: 10px;
+  background: #f1cb7a;
+  color: #4c0610;
+  font-family: var(--xmp-body), sans-serif;
+  font-size: 3.9cqi;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.xmp__button:hover { background: #ffdc93; }
+
+@keyframes xmpIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmp[open] { animation: none; }
+}

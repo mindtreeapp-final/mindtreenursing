@@ -8,11 +8,11 @@ import "./offers.css";
 const defaultOffers = [
   {
     id: 1,
-    badge: "5%\nOFF",
+    badge: "FREEE",
     badgeClass: "green",
-    title: "Special Offer",
-    desc: "5% Off on OSCE and IQN Courses",
-    link: "https://forms.zohopublic.in/mindtreenursingsolutions/form/ClientDetails1/formperma/76KIBTp9LCYH_lA6B0jGSwAH8FJ4nmjU8ovh7b6l-tQ",
+    title: "Christmas Offer",
+    desc: "3 Days Free OSCE Class",
+    link: "/christmas",
   },
   /*{
     id: 2,

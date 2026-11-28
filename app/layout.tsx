@@ -7,6 +7,8 @@ import Footer from "./components/footer/page.js"
 import OffersButton from "./components/offers/page.js";
 
 import ScrollAnimations from "./components/ScrollAnimations";
+import HideOnLandingPages from "./components/HideOnLandingPages";
+import ChristmasPopup from "./components/christmas-popup/ChristmasPopup";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -44,15 +46,20 @@ export default function RootLayout({
         </noscript>
 
       <ScrollAnimations />
-      
-      <Nav />
-  
-        {children}       
+      <ChristmasPopup />
+
+      <HideOnLandingPages>
+        <Nav />
+      </HideOnLandingPages>
+
+        {children}
           <WhatsAppButton phoneNumber="919778286707" message="Hello, I'd like to know more about your services." />
            <OffersButton />
     
-        <Footer/>
-       
+        <HideOnLandingPages>
+          <Footer/>
+        </HideOnLandingPages>
+
         </body>
       
     </html>
