@@ -173,7 +173,7 @@ export default function ContactPage() {
             </div>
             <div>
               <span className="ct-strip__label">NZ Office</span>
-              <span className="ct-strip__value">+64 22 123 0023</span>
+              <span className="ct-strip__value">+64 22 367 8770</span>
             </div>
           </a>
           <div className="ct-strip__sep" />

@@ -51,9 +51,25 @@ export default function Nav() {
   return (
     <>
       {/* ── TOP BAR ── */}
+      
       <div className="topbar">
+        
         <div className="topbar-left">
-          <a className="topbar-item" href="https://wa.me/64212178770" target="_blank" rel="noopener noreferrer">
+           <a className="topbar-item" href="https://wa.me/64221230023" target="_blank" rel="noopener noreferrer">
+            <svg
+              className="topbar-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+            >
+              
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+            </svg>
+            +64 22 367 8770  
+          </a>
+          <div className="topbar-sep" />
+          <a className="topbar-item" href="https://wa.me/64223678770" target="_blank" rel="noopener noreferrer">
             <svg className="topbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
             </svg>
@@ -67,20 +83,7 @@ export default function Nav() {
             +91 9778 286 707
           </a>
           <div className="topbar-sep" />
-          <a className="topbar-item" href="https://wa.me/64221230023" target="_blank" rel="noopener noreferrer">
-            <svg
-              className="topbar-icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-            >
-              
-              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
-            </svg>
-            +64 22 123 0023
-          </a>
-          <div className="topbar-sep" />
+         
           <a className="topbar-item" href="https://wa.me/971568186980" target="_blank" rel="noopener noreferrer">
             <svg className="topbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
@@ -123,7 +126,7 @@ export default function Nav() {
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
               <circle cx="12" cy="10" r="3" />
             </svg>
-            30/167 Whitney St, Blockhouse
+         63 Wrights Road, Middleton, Christchurch 8024
           </a>
         </div>
 
