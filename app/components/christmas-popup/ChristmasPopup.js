@@ -107,7 +107,7 @@ export default function ChristmasPopup() {
         <div className="xmp__text">
           <span className="xmp__eyebrow">Christmas Special · December Batches</span>
           <h2 id="xmp-title" className="xmp__title">
-            <span>FREE 3-Day</span> New Zealand OSCE Training
+            <span>NZD 800</span>2-Week Intensive OSCE Training in New Zealand
           </h2>
           <Link href={OFFER_PAGE} className="xmp__button" onClick={close}>
             Register Now

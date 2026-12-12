@@ -3,9 +3,9 @@
 import Christmas from "./christmas";
 
 export const metadata = {
-  title: "Free 3-Day New Zealand OSCE Training | December Batches",
+  title: "2-Week New Zealand OSCE Training — Just NZD 800 | Mindtree",
   description:
-    "Free 3-day New Zealand OSCE training in Kerala this December. 10 AM to 5 PM, hostel on campus, limited seats. WhatsApp or call 9778286707.",
+    "2-week OSCE training in New Zealand for just NZD 800, in Auckland and Christchurch. For internationally qualified nurses who have cleared the theory exam. WhatsApp or call 9778286707.",
 };
 
 export default function ChristmasPage() {

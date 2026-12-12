@@ -18,7 +18,7 @@ const bodyFont = Plus_Jakarta_Sans({
 });
 
 const WHATSAPP_URL = `https://wa.me/919778286707?text=${encodeURIComponent(
-  "Hi, I would like to register for the free 3-day New Zealand OSCE training."
+  "Hi, I would like to register for the 2-week New Zealand OSCE training (NZD 800)."
 )}`;
 const PHONE_URL = "tel:+919778286707";
 
@@ -28,9 +28,9 @@ const PHONE_URL = "tel:+919778286707";
    ────────────────────────────────────────────────────────── */
 const CONTENT = {
   hero: {
-    badge: "Christmas Special · December Batches",
-    title: "FREE 3-Day New Zealand",
-    highlight: "OSCE Training",
+    badge: "Christmas Special · Auckland & Christchurch",
+    title: "2 Weeks of OSCE Training in New Zealand —",
+    highlight: "Just NZD 800",
     subtitle:
       "Preparing to become a Registered Nurse in New Zealand? Even after clearing the theory exam, many people fail at the OSCE. Mindtree Academy is here to help you prepare.",
     tags: [
@@ -38,25 +38,25 @@ const CONTENT = {
       "Clinical Skills",
       "Nursing Procedures",
       "Station Tips",
-      "Simulation Lab",
-      "Hostel Facility",
+      "Simulation Practice",
+      "Auckland & Christchurch",
     ],
-    formHeading: "Reserve your free seat",
+    formHeading: "Reserve your seat",
     formButton: "Register Now",
     seats: "Seats are limited in every batch",
   },
   steps: {
-    label: "Simple & Free",
+    label: "Simple & Quick",
     heading: "Register in 3 easy steps",
     items: [
       { title: "Submit the form", body: "Share your name and phone number." },
       { title: "Talk to our team", body: "We call you back about your batch." },
-      { title: "Attend the training", body: "Join a December batch, 10 AM to 5 PM." },
+      { title: "Attend the training", body: "Join a two-week batch in Auckland or Christchurch." },
     ],
-    button: "Fill the Form — It's Free",
+    button: "Fill the Form to Register",
   },
   learn: {
-    label: "Free Training",
+    label: "OSCE Classes",
     heading: "What you will learn",
     items: [
       "OSCE exam pattern",
@@ -66,16 +66,16 @@ const CONTENT = {
     ],
   },
   details: {
-    label: "December Batches",
-    heading: "Training details",
+    label: "The Program",
+    heading: "Where & who it's for",
     items: [
+      { title: "2-Week Program", body: "A focused two-week OSCE training program." },
+      { title: "Auckland", body: "Train with us in Auckland, New Zealand." },
+      { title: "Christchurch", body: "Train with us in Christchurch, New Zealand." },
       {
-        title: "Simulation Lab",
-        body: "One of the largest simulation labs in India, in Kerala.",
+        title: "For IQNs",
+        body: "For internationally qualified nurses who have cleared the theory exam.",
       },
-      { title: "Batches", body: "The first 3 days of every week (3 batches)." },
-      { title: "Timing", body: "10 AM to 5 PM." },
-      { title: "Hostel", body: "Hostel facility on the same campus." },
     ],
   },
   cta: {

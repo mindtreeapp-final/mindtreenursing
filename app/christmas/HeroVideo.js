@@ -46,7 +46,7 @@ export default function HeroVideo() {
       <a
         href="#enquire"
         className="xm-video__link"
-        aria-label="3 days free OSCE training, a Christmas offer. Claim now on the registration form."
+        aria-label="2-week OSCE training in New Zealand for NZD 800, a Christmas offer. Register now on the form."
       />
 
       <button type="button" className="xm-video__toggle" onClick={toggle}>
